@@ -112,7 +112,7 @@ wp i18n make-pot . resources/languages/simplify-admin-menus.pot
 
 - WordPress 5.0 or higher
 - PHP 7.4 or higher
-- Node.js 16.0 or higher (for development)
+- Node.js 18.0 or higher (for development)
 - npm 8.0 or higher (for development)
 
 ## Support
@@ -177,3 +177,7 @@ Created by Adam Alexandersson
 ### 2.0.1
 - Added command palette available as a hideable admin bar item.
 - Tested with Wordpress 7.1
+
+### 2.0.2
+- Updated build dependencies to address security advisories.
+- Tested with Wordpress 7.2
