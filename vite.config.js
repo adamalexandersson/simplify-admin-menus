@@ -5,9 +5,9 @@ export default defineConfig({
   build: {
     manifest: true,
     outDir: 'dist',
-    rollupOptions: {
+    rolldownOptions: {
       input: {
-        admin: resolve(__dirname, 'resources/assets/js/admin.js'),
+        admin: resolve(import.meta.dirname, 'resources/assets/js/admin.js'),
       },
       output: {
         entryFileNames: 'js/[name].[hash].js',
