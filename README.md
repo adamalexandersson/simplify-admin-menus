@@ -179,4 +179,5 @@ Created by Adam Alexandersson
 
 ### 2.0.2
 - Updated build dependencies to address security advisories.
+- Added GitHub Actions publishing to WordPress.org.
 - Tested with Wordpress 7.2

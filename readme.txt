@@ -89,6 +89,7 @@ No, this plugin only modifies the admin interface and admin bar. It does not aff
 
 = 2.0.2 =
 * Updated build dependencies to address security advisories.
+* Added GitHub Actions publishing to WordPress.org.
 * Tested with Wordpress 7.2
 
 = 2.0.1 =
