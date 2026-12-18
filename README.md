@@ -181,3 +181,6 @@ Created by Adam Alexandersson
 - Updated build dependencies to address security advisories.
 - Added GitHub Actions publishing to WordPress.org.
 - Tested with Wordpress 7.2
+
+### 2.0.3
+- Updated Vite to 8.4.4.

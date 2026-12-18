@@ -2,7 +2,7 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Simplify Admin Menus 2.0.2\n"
+"Project-Id-Version: Simplify Admin Menus 2.0.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/simplify-admin-"
 "menus\n"
 "POT-Creation-Date: 2026-08-18T11:01:17+00:00\n"
